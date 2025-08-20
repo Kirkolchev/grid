@@ -48,24 +48,13 @@
 
 .page {
     // .page__architectural
-
     &__architectural {
         margin-bottom: toRem(100);
     }
 }
 .architectural {
-    // .architectural__container
-
-    &__container {
-    }
-
-    // .architectural__body
-
-    &__body {
-    }
 
     // .architectural__item
-
     &__item {
         &:nth-child(1) {
             grid-area: 1/ 1 / 2 / 1;
@@ -86,13 +75,6 @@
             grid-area: 3 / 2 / 4 / 4;
         }
     }
-
-    // .architectural__text
-
-    &__text {
-    }
-
-    // .architectural__title
 }
 
 // --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -139,20 +121,6 @@
     }
 }
 .fachion {
-    // .fachion__container
-
-    &__container {
-    }
-
-    // .fachion__titles
-
-    &__titles {
-    }
-
-    // .fachion__body
-
-    &__body {
-    }
 
     // .fachion__item
 
@@ -189,21 +157,5 @@
         }
     }
 
-    // .fachion__text
+}
 
-    &__text {
-    }
-
-    // .fachion__title
-
-    &__title {
-    }
-}
-.grid {
-}
-.titles {
-}
-.items {
-}
-.item {
-}
